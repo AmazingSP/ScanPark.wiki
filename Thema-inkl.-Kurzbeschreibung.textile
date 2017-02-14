@@ -1,0 +1,12 @@
+Automatisiertes Abrechnungssystem für Parkanlagen  
+
+Name des Projekts:      ScanPark
+Mitglieder:             Julian Hügel, Arthur Böhm und Michael Keller
+
+Kurzbeschreibung:	
+Ein potenzieller Kunde registriert sich mit unserer Webanwendung und hinterlegt seine Persönliche Daten wie Vor- und Nachname, Adresse, E-Mail, Bankverbindung und Kennzeichen. 
+In der Parkanlage sind beim Herausfahren Kameras und Sensoren angebracht, welche das Kennzeichen des Kunden abscannen. 
+
+Die Kennzeichen werden in einer Datei gespeichert und mehrmals am Tag automatisch an unsere Datenbank gesendet. 
+Die Datenbank gleicht anhand des Nummernschildes das angelegte Profil und die Bankverbindung ab. Je nach Parkdauer wird der entsprechende Betrag per Lastschriftverfahren automatisch eingezogen. Der Kunde erhält daraufhin eine Rechnung per E-Mail.
+
